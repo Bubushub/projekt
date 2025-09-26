@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekttervezési Technikák | Modern Módszerek</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Projekttervezési Technikák</h1>
+            <p class="hero-subtitle">Modern módszerek a sikeres projektmenedzsmenthez</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div class="container">
+                <h2>Miért fontos a projekttervezés?</h2>
+                <p>A sikeres projektek alapja a megfelelő tervezés. A jól megtervezett projekt időben és költségvetésen belül valósul meg, miközben a csapat tagjai tisztában vannak a feladataikkal és a projekt céljával. A modern projekttervezési technikák segítenek optimalizálni az erőforrásokat, csökkenteni a kockázatokat és növelni a hatékonyságot.</p>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⏰</div>
+                        <h3>Időgazdálkodás</h3>
+                        <p>Pontos ütemezés és határidők betartása</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💰</div>
+                        <h3>Költségkontroll</h3>
+                        <p>Átlátható költségvetés és erőforrás-kezelés</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎯</div>
+                        <h3>Célok elérése</h3>
+                        <p>Világos célkitűzések és mérföldkövek</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="methods">
+            <div class="container">
+                <h2>Népszerű Projekttervezési Módszerek</h2>
+                
+                <!-- Gantt Chart -->
+                <div class="method-card">
+                    <div class="method-header">
+                        <div class="method-icon gantt-icon">
+                            <svg viewBox="0 0 100 60" width="80" height="48">
+                                <rect x="5" y="10" width="30" height="8" fill="#4A90E2" rx="2"/>
+                                <rect x="15" y="25" width="40" height="8" fill="#7ED321" rx="2"/>
+                                <rect x="25" y="40" width="25" height="8" fill="#F5A623" rx="2"/>
+                                <line x1="0" y1="0" x2="0" y2="60" stroke="#ddd" stroke-width="2"/>
+                                <line x1="0" y1="58" x2="100" y2="58" stroke="#ddd" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Gantt-diagram</h3>
+                        <p class="method-subtitle">Időalapú vizualizáció</p>
+                    </div>
+                    <div class="method-content">
+                        <p>A Gantt-diagram egy vízszintes sávdiagram, amely a projekt feladatait időrendben ábrázolja. Minden feladat egy sávval van reprezentálva, amelynek hossza a feladat időtartamát mutatja.</p>
+                        
+                        <div class="pros-cons">
+                            <div class="pros">
+                                <h4>✅ Előnyök</h4>
+                                <ul>
+                                    <li>Vizuálisan átlátható időbeosztás</li>
+                                    <li>Feladatok közötti függőségek megjelenítése</li>
+                                    <li>Projekt előrehaladás nyomon követése</li>
+                                    <li>Kritikus út azonosítása</li>
+                                </ul>
+                            </div>
+                            <div class="cons">
+                                <h4>❌ Hátrányok</h4>
+                                <ul>
+                                    <li>Komplex projekteknél túl bonyolult lehet</li>
+                                    <li>Gyakori változtatások nehezen kezelhetők</li>
+                                    <li>Nem alkalmas agilis fejlesztéshez</li>
+                                    <li>Részletes előzetes tervezést igényel</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kanban -->
+                <div class="method-card">
+                    <div class="method-header">
+                        <div class="method-icon kanban-icon">
+                            <svg viewBox="0 0 100 60" width="80" height="48">
+                                <rect x="5" y="5" width="25" height="50" fill="#f8f9fa" stroke="#ddd" stroke-width="2" rx="4"/>
+                                <rect x="37" y="5" width="25" height="50" fill="#f8f9fa" stroke="#ddd" stroke-width="2" rx="4"/>
+                                <rect x="69" y="5" width="25" height="50" fill="#f8f9fa" stroke="#ddd" stroke-width="2" rx="4"/>
+                                <rect x="8" y="15" width="19" height="8" fill="#4A90E2" rx="2"/>
+                                <rect x="8" y="28" width="19" height="8" fill="#4A90E2" rx="2"/>
+                                <rect x="40" y="15" width="19" height="8" fill="#F5A623" rx="2"/>
+                                <rect x="72" y="15" width="19" height="8" fill="#7ED321" rx="2"/>
+                            </svg>
+                        </div>
+                        <h3>Kanban</h3>
+                        <p class="method-subtitle">Feladatok állapot szerinti kezelése</p>
+                    </div>
+                    <div class="method-content">
+                        <p>A Kanban egy vizuális munkafolyamat-kezelési módszer, amely kártyák és oszlopok segítségével ábrázolja a feladatok állapotát. A feladatok a "Tennivaló", "Folyamatban" és "Kész" oszlopok között mozognak.</p>
+                        
+                        <div class="pros-cons">
+                            <div class="pros">
+                                <h4>✅ Előnyök</h4>
+                                <ul>
+                                    <li>Egyszerű és intuitív használat</li>
+                                    <li>Folyamatos javítás támogatása</li>
+                                    <li>Munkafolyamat átláthatósága</li>
+                                    <li>Rugalmas és adaptálható</li>
+                                </ul>
+                            </div>
+                            <div class="cons">
+                                <h4>❌ Hátrányok</h4>
+                                <ul>
+                                    <li>Nem alkalmas időalapú tervezésre</li>
+                                    <li>Komplex függőségek nehezen kezelhetők</li>
+                                    <li>Hosszú távú tervezés korlátozott</li>
+                                    <li>Csapat fegyelem szükséges</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scrum -->
+                <div class="method-card">
+                    <div class="method-header">
+                        <div class="method-icon scrum-icon">
+                            <svg viewBox="0 0 100 60" width="80" height="48">
+                                <circle cx="20" cy="30" r="15" fill="#4A90E2" opacity="0.3"/>
+                                <circle cx="50" cy="30" r="15" fill="#7ED321" opacity="0.3"/>
+                                <circle cx="80" cy="30" r="15" fill="#F5A623" opacity="0.3"/>
+                                <text x="20" y="35" text-anchor="middle" font-size="8" fill="#333">S1</text>
+                                <text x="50" y="35" text-anchor="middle" font-size="8" fill="#333">S2</text>
+                                <text x="80" y="35" text-anchor="middle" font-size="8" fill="#333">S3</text>
+                                <path d="M 35 30 Q 42 20 43 30" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                <path d="M 65 30 Q 72 20 73 30" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                            </svg>
+                        </div>
+                        <h3>Scrum</h3>
+                        <p class="method-subtitle">Agilis, sprint-alapú módszertan</p>
+                    </div>
+                    <div class="method-content">
+                        <p>A Scrum egy agilis keretrendszer, amely rövid, iteratív ciklusokban (sprint) dolgozik. A csapat rendszeres megbeszéléseken keresztül tervez, fejleszt és értékel, folyamatosan alkalmazkodva a változó követelményekhez.</p>
+                        
+                        <div class="pros-cons">
+                            <div class="pros">
+                                <h4>✅ Előnyök</h4>
+                                <ul>
+                                    <li>Gyors alkalmazkodás a változásokhoz</li>
+                                    <li>Rendszeres visszajelzés és javítás</li>
+                                    <li>Csapatmunka és kommunikáció erősítése</li>
+                                    <li>Korai és gyakori szállítás</li>
+                                </ul>
+                            </div>
+                            <div class="cons">
+                                <h4>❌ Hátrányok</h4>
+                                <ul>
+                                    <li>Tapasztalt csapatot igényel</li>
+                                    <li>Nem alkalmas minden projekttípusra</li>
+                                    <li>Dokumentáció hiánya lehet probléma</li>
+                                    <li>Állandó ügyfél-bevonás szükséges</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="additional-methods">
+            <div class="container">
+                <h2>További Technikák</h2>
+                <div class="additional-grid">
+                    <div class="additional-card">
+                        <h3>PERT</h3>
+                        <p><strong>Program Evaluation and Review Technique</strong> - Valószínűségi időbecslés alapján működő hálótervezési módszer, amely különösen hasznos bizonytalan időtartamú feladatok esetén.</p>
+                    </div>
+                    <div class="additional-card">
+                        <h3>CPM</h3>
+                        <p><strong>Critical Path Method</strong> - A kritikus út módszere, amely azonosítja a projekt leghosszabb útvonalát és a legfontosabb feladatokat az időbeni befejezéshez.</p>
+                    </div>
+                    <div class="additional-card">
+                        <h3>Waterfall</h3>
+                        <p><strong>Vízesés modell</strong> - Lineáris, szekvenciális megközelítés, ahol minden fázis a következő előfeltétele. Jól definiált követelményű projekteknél hatékony.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="comparison">
+            <div class="container">
+                <h2>Összehasonlító Táblázat</h2>
+                <div class="table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Módszer</th>
+                                <th>Mikor használjuk</th>
+                                <th>Főbb előnyök</th>
+                                <th>Főbb hátrányok</th>
+                                <th>Projekt típus</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Gantt</strong></td>
+                                <td>Jól definiált, lineáris projektek</td>
+                                <td>Vizuális időbeosztás, függőségek</td>
+                                <td>Rugalmatlan, komplex lehet</td>
+                                <td>Építkezés, gyártás</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kanban</strong></td>
+                                <td>Folyamatos munkafolyamatok</td>
+                                <td>Egyszerű, rugalmas, átlátható</td>
+                                <td>Nincs időtervezés</td>
+                                <td>Támogatás, karbantartás</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Scrum</strong></td>
+                                <td>Agilis szoftverfejlesztés</td>
+                                <td>Adaptív, gyors visszajelzés</td>
+                                <td>Tapasztalt csapat kell</td>
+                                <td>Szoftverfejlesztés</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PERT</strong></td>
+                                <td>Bizonytalan időtartamú feladatok</td>
+                                <td>Valószínűségi becslés</td>
+                                <td>Komplex számítások</td>
+                                <td>Kutatás-fejlesztés</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CPM</strong></td>
+                                <td>Kritikus feladatok azonosítása</td>
+                                <td>Optimális erőforrás-elosztás</td>
+                                <td>Statikus tervezés</td>
+                                <td>Nagyberuházások</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Waterfall</strong></td>
+                                <td>Stabil követelmények</td>
+                                <td>Strukturált, dokumentált</td>
+                                <td>Rugalmatlan változásokra</td>
+                                <td>Szabályozott iparágak</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Projekttervezési Technikák. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+</body>
+</html>
